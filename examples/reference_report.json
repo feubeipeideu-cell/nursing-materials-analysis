@@ -1,0 +1,83 @@
+{
+  "version": "V1.0",
+  "data_status": "合成/参考数据",
+  "material": "HDI/EG illustrative PU oligomer",
+  "condition": "未声明",
+  "input_sha256": "e0bab5b07c85818119a5b9808a7c092dd9dcb8746fbf55e011bf4c8fd4da414b",
+  "cutoff": 0.3,
+  "confirmation_frames": 2,
+  "summary": [
+    {
+      "time_ps": 0.0,
+      "initial_bond_retention": 1.0,
+      "backbone_retention": 1.0,
+      "components": 1,
+      "largest_component_atoms": 112,
+      "initial_bonds_missing": 0,
+      "new_bonds": 0,
+      "total_mass_u": 752.86,
+      "carbon_component_count": 1,
+      "carbon_component_Mn_u": 752.86,
+      "carbon_component_Mw_u": 752.86
+    }
+  ],
+  "confirmed_events": [],
+  "raw_events": [],
+  "species": [
+    {
+      "time_ps": 0.0,
+      "formula": "C32H60N6O14",
+      "count": 1
+    }
+  ],
+  "motifs": [
+    {
+      "carbon": 4,
+      "carbonyl_O": 5,
+      "alkoxy_O": 3,
+      "nitrogen": 6
+    },
+    {
+      "carbon": 14,
+      "carbonyl_O": 15,
+      "alkoxy_O": 16,
+      "nitrogen": 13
+    },
+    {
+      "carbon": 20,
+      "carbonyl_O": 21,
+      "alkoxy_O": 19,
+      "nitrogen": 22
+    },
+    {
+      "carbon": 30,
+      "carbonyl_O": 31,
+      "alkoxy_O": 32,
+      "nitrogen": 29
+    },
+    {
+      "carbon": 36,
+      "carbonyl_O": 37,
+      "alkoxy_O": 35,
+      "nitrogen": 38
+    },
+    {
+      "carbon": 46,
+      "carbonyl_O": 47,
+      "alkoxy_O": 48,
+      "nitrogen": 45
+    }
+  ],
+  "motif_series": [
+    {
+      "time_ps": 0.0,
+      "initial_motifs": 6,
+      "connected_motifs": 6,
+      "connected_fraction": 1.0
+    }
+  ],
+  "warnings": [
+    "仅供科研辅助，不用于患者安全性或导管更换决策。",
+    "连通组分质量不等同于实验聚合物分子量。"
+  ]
+}

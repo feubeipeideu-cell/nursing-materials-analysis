@@ -1,0 +1,179 @@
+{
+  "version": "V1.0",
+  "data_status": "合成/参考数据",
+  "material": "PU toy graph",
+  "condition": "未声明",
+  "input_sha256": "b245d460e7a69b196a2c34e29728a05e6218dbc607b22c61d93539fbe108042d",
+  "cutoff": 0.3,
+  "confirmation_frames": 2,
+  "summary": [
+    {
+      "time_ps": 0.0,
+      "initial_bond_retention": 1.0,
+      "backbone_retention": 1.0,
+      "components": 1,
+      "largest_component_atoms": 8,
+      "initial_bonds_missing": 0,
+      "new_bonds": 0,
+      "total_mass_u": 106.06,
+      "carbon_component_count": 1,
+      "carbon_component_Mn_u": 106.06,
+      "carbon_component_Mw_u": 106.06
+    },
+    {
+      "time_ps": 1.0,
+      "initial_bond_retention": 0.8571428571428571,
+      "backbone_retention": 0.8571428571428571,
+      "components": 2,
+      "largest_component_atoms": 5,
+      "initial_bonds_missing": 1,
+      "new_bonds": 0,
+      "total_mass_u": 106.06,
+      "carbon_component_count": 2,
+      "carbon_component_Mn_u": 53.03,
+      "carbon_component_Mw_u": 56.22128947765415
+    },
+    {
+      "time_ps": 2.0,
+      "initial_bond_retention": 0.7142857142857143,
+      "backbone_retention": 0.7142857142857143,
+      "components": 3,
+      "largest_component_atoms": 3,
+      "initial_bonds_missing": 2,
+      "new_bonds": 0,
+      "total_mass_u": 106.06,
+      "carbon_component_count": 3,
+      "carbon_component_Mn_u": 35.35333333333333,
+      "carbon_component_Mw_u": 36.134691514237225
+    },
+    {
+      "time_ps": 3.0,
+      "initial_bond_retention": 0.8571428571428571,
+      "backbone_retention": 0.8571428571428571,
+      "components": 2,
+      "largest_component_atoms": 6,
+      "initial_bonds_missing": 1,
+      "new_bonds": 0,
+      "total_mass_u": 106.06,
+      "carbon_component_count": 2,
+      "carbon_component_Mn_u": 53.03,
+      "carbon_component_Mw_u": 64.834646426551
+    }
+  ],
+  "confirmed_events": [
+    {
+      "first_time_ps": 1.0,
+      "confirmed_time_ps": 2.0,
+      "event": "断裂",
+      "atom_i": 2,
+      "atom_j": 3,
+      "bond": "C-N",
+      "urethane_role": "其他"
+    },
+    {
+      "first_time_ps": 2.0,
+      "confirmed_time_ps": 3.0,
+      "event": "断裂",
+      "atom_i": 5,
+      "atom_j": 6,
+      "bond": "C-O",
+      "urethane_role": "其他"
+    }
+  ],
+  "raw_events": [
+    {
+      "time_ps": 1.0,
+      "event": "断裂",
+      "atom_i": 2,
+      "atom_j": 3,
+      "bond": "C-N"
+    },
+    {
+      "time_ps": 2.0,
+      "event": "断裂",
+      "atom_i": 5,
+      "atom_j": 6,
+      "bond": "C-O"
+    },
+    {
+      "time_ps": 3.0,
+      "event": "形成",
+      "atom_i": 2,
+      "atom_j": 3,
+      "bond": "C-N"
+    }
+  ],
+  "species": [
+    {
+      "time_ps": 0.0,
+      "formula": "C5NO2",
+      "count": 1
+    },
+    {
+      "time_ps": 1.0,
+      "formula": "C2O",
+      "count": 1
+    },
+    {
+      "time_ps": 1.0,
+      "formula": "C3NO",
+      "count": 1
+    },
+    {
+      "time_ps": 2.0,
+      "formula": "C2N",
+      "count": 1
+    },
+    {
+      "time_ps": 2.0,
+      "formula": "C2O",
+      "count": 1
+    },
+    {
+      "time_ps": 2.0,
+      "formula": "CO",
+      "count": 1
+    },
+    {
+      "time_ps": 3.0,
+      "formula": "C4NO",
+      "count": 1
+    },
+    {
+      "time_ps": 3.0,
+      "formula": "CO",
+      "count": 1
+    }
+  ],
+  "motifs": [],
+  "motif_series": [
+    {
+      "time_ps": 0,
+      "initial_motifs": 0,
+      "connected_motifs": 0,
+      "connected_fraction": null
+    },
+    {
+      "time_ps": 1,
+      "initial_motifs": 0,
+      "connected_motifs": 0,
+      "connected_fraction": null
+    },
+    {
+      "time_ps": 2,
+      "initial_motifs": 0,
+      "connected_motifs": 0,
+      "connected_fraction": null
+    },
+    {
+      "time_ps": 3,
+      "initial_motifs": 0,
+      "connected_motifs": 0,
+      "connected_fraction": null
+    }
+  ],
+  "warnings": [
+    "仅供科研辅助，不用于患者安全性或导管更换决策。",
+    "连通组分质量不等同于实验聚合物分子量。"
+  ]
+}

@@ -1,0 +1,49 @@
+test_demo (test_core.TestCore.test_demo) ... ok
+test_invalid (test_core.TestCore.test_invalid) ... ok
+test_unannotated (test_core.TestCore.test_unannotated) ... ok
+test_invalid_confirm (test_final.FinalTests.test_invalid_confirm) ... ok
+test_invalid_threshold (test_final.FinalTests.test_invalid_threshold) ... ok
+test_query_route (test_final.FinalTests.test_query_route) ... 127.0.0.1 - - [01/Dec/2026 13:37:39] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:37:39] "GET /demo?x=1 HTTP/1.1" 200 -
+ok
+test_static_limits (test_final.FinalTests.test_static_limits) ... ok
+test_user_report_parameters (test_final.FinalTests.test_user_report_parameters) ... ok
+test_absent_pairs (test_materials.TestMaterials.test_absent_pairs) ... ok
+test_build_models (test_materials.TestMaterials.test_build_models) ... ok
+test_new_http_routes (test_materials.TestMaterials.test_new_http_routes) ... 127.0.0.1 - - [01/Dec/2026 13:37:40] "GET /pvc?test=1 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:37:40] "POST /analyze HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:37:40] "GET /pdms?test=1 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:37:40] "POST /analyze HTTP/1.1" 200 -
+ok
+test_pdms_break_restore (test_materials.TestMaterials.test_pdms_break_restore) ... ok
+test_pdms_static (test_materials.TestMaterials.test_pdms_static) ... ok
+test_pvc_break_restore (test_materials.TestMaterials.test_pvc_break_restore) ... ok
+test_pvc_static (test_materials.TestMaterials.test_pvc_static) ... ok
+test_ester_excluded (test_peu.PEU.test_ester_excluded) ... ok
+test_reference (test_peu.PEU.test_reference) ... ok
+test_model (test_pu.TestPU.test_model) ... ok
+test_persistence (test_pu.TestPU.test_persistence) ... ok
+test_rdf (test_pu.TestPU.test_rdf) ... ok
+test_peu_reference_http (test_release.ReleaseTests.test_peu_reference_http) ... 127.0.0.1 - - [01/Dec/2026 13:37:41] "GET /peu HTTP/1.1" 200 -
+ok
+test_peu_reference_import (test_release.ReleaseTests.test_peu_reference_import) ... ok
+test_bad_index (test_stage3.Stage3.test_bad_index) ... ok
+test_convert (test_stage3.Stage3.test_convert) ... ok
+test_decode (test_stage3.Stage3.test_decode) ... ok
+test_floor (test_stage3.Stage3.test_floor) ... ok
+test_motif (test_stage3.Stage3.test_motif) ... ok
+test_bad_diagonal (test_stage4.Stage4.test_bad_diagonal) ... ok
+test_digest (test_stage4.Stage4.test_digest) ... ok
+test_http (test_stage4.Stage4.test_http) ... 127.0.0.1 - - [01/Dec/2026 13:37:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:37:41] "GET /demo HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:37:41] "POST /analyze HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:37:41] "POST /analyze HTTP/1.1" 400 -
+ok
+test_nan_floor (test_stage4.Stage4.test_nan_floor) ... ok
+test_provenance (test_stage4.Stage4.test_provenance) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.881s
+
+OK
+隔离浏览器测试通过：人工轨迹、PVC、PDMS、PEU、静态统计、专项表、JSON导出、异常清除；使用真实后端计算夹具，不是HTTP浏览器联调。
